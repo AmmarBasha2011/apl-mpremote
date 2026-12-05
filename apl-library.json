@@ -1,0 +1,20 @@
+{
+  "name": "mpremote",
+  "package": "mpremote",
+  "version": "1.0.0",
+  "title": "مكتبة mpremote — مكتبة mpremote للغة APL للغة APL",
+  "description": "مكتبة mpremote للغة APL. كلمات عربية للغة APL تلف حزمة mpremote.",
+  "entry": "mpremote_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mpremote"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mpremote"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mpremote"
+}
